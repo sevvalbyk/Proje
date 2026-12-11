@@ -1,0 +1,33 @@
+name: Katkı Günlüğünü Güncelle
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  katki-gunlugu:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Repoyu çek (tüm geçmişiyle)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Katkı günlüğünü oluştur
+        run: bash katki_gunlugu_olustur.sh
+
+      - name: Değişiklik varsa commit'le ve push et
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- KATKI_GUNLUGU.md; then
+            git add KATKI_GUNLUGU.md
+            git commit -m "Katkı günlüğünü otomatik güncelle"
+            git push
+          else
+            echo "Değişiklik yok, commit atılmadı."
+          fi
