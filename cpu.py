@@ -82,3 +82,32 @@ def _execute(self, opcode, r, s, t, xy, exec_pc):
             0xC: "HALT",
         }
         return names.get(op, f"OP_{op:X} {ir:04X}")
+    def _read(self, addr):
+        addr &= 0xFF
+        if hasattr(self.memory, "read"):
+            return self.memory.read(addr) & 0xFF
+        return self.memory[addr] & 0xFF
+
+    def run(self, trace=False):
+        while not self.halted:
+            if self.steps >= MAX_STEPS:
+                self.halted = True
+                self.stop_reason = f"STEP LIMIT REACHED at PC={self.pc:02X}"
+                break
+
+            exec_pc = self.pc
+            self.ir = (self._read(exec_pc) << 8) | self._read((exec_pc + 1) & 0xFF)
+            self.pc = (exec_pc + 2) & 0xFF
+            self.steps += 1
+
+            op = (self.ir >> 12) & 0xF
+            r = (self.ir >> 8) & 0xF
+            s = (self.ir >> 4) & 0xF
+            t = self.ir & 0xF
+            xy = self.ir & 0xFF
+
+            effect = self._execute(op, r, s, t, xy, exec_pc)
+            if trace:
+                self.trace.append(f"{self.steps} {exec_pc:02X} {self.ir:04X} {self.disassemble(self.ir)} | {effect}")
+
+        return self
