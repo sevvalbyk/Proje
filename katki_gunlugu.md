@@ -5,4 +5,4 @@
 |12.12.2026|Şevval BÜYÜK|Rol B|cpu.py iskeleti oluşturdum, R0-RF yazmaçlar, PC/IR yapısı ve 8-bit ikiye tümleyen dönüşüm fonksiyonu ekledim.|2|3bee689|
 |12.12.2026|Şevval BÜYÜK|Rol B|cpu.py: _execute metodu ekledim|4|550caae|
 |12.12.2026|Şevval BÜYÜK|Rol B|cpu.py: disassemble metodu ekledim|1|5548df8|
-|12.12.2026|Şevval BÜYÜK|Rol B||cpu.py: _read ve run (getir-coz-yurut dongusu ve 1000 adim siniri) ekledim|---|
+|12.12.2026|Şevval BÜYÜK|Rol B|cpu.py: _read ve run (getir-coz-yurut dongusu ve 1000 adim siniri) ekledim|2|51b540b|
