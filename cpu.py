@@ -63,3 +63,22 @@ def _execute(self, opcode, r, s, t, xy, exec_pc):
             return "HALT"
 
         return f"opcode {opcode:X} (external)"
+  
+  def disassemble(self, ir):
+        op = (ir >> 12) & 0xF
+        r = (ir >> 8) & 0xF
+        s = (ir >> 4) & 0xF
+        t = ir & 0xF
+        xy = ir & 0xFF
+
+        names = {
+            0x4: f"MOVE R{s:X}<-R{r:X}",
+            0x5: f"ADD R{r:X}<-R{s:X}+R{t:X}",
+            0x7: f"OR R{r:X}<-R{s:X}|R{t:X}",
+            0x8: f"AND R{r:X}<-R{s:X}&R{t:X}",
+            0x9: f"XOR R{r:X}<-R{s:X}^{t:X}",
+            0xA: f"ROT R{r:X} right {t:X}",
+            0xB: f"JUMP {xy:02X} if R{r:X}==R0",
+            0xC: "HALT",
+        }
+        return names.get(op, f"OP_{op:X} {ir:04X}")
