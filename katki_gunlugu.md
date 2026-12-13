@@ -7,3 +7,4 @@
 |12.12.2026|Şevval BÜYÜK|Rol B|cpu.py: disassemble metodu ekledim|1|5548df8|
 |12.12.2026|Şevval BÜYÜK|Rol B|cpu.py: _read ve run (getir-coz-yurut dongusu ve 1000 adim siniri) ekledim|2|51b540b|
 |12.12.2026|Şevval BÜYÜK|Rol B|cpu.py dosyasındaki girinti ve yazım hatalarını düzelttim, kodun eksiksiz çalıştığından emin oldum|-|6757dd0|
+|13.12.2026|DEFNE ÖZSOY|RolA|memory.py: 256 hucrelik bellek sinifi ekledim|881e98d|
