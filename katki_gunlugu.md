@@ -10,3 +10,4 @@
 |13.12.2026|DEFNE ÖZSOY|RolA|memory.py: 256 hucrelik bellek sinifi ekledim|2|881e98d|
 |13.12.2026|DEFNEÖZSOY|RolA|memory.py: dosya yukleyici ve satir bazli hata dogrulama eklendi|5|90440b1|
 |13.12.2026|defne özsoy|ROLA|memory.py: 1, 2, 3, D, E ve F komutlari uygulandi|1|346174e|
+|13.12.21026|DEFNE ÖZSOY|ROL A|vole.py: CLI argumanlari, cikti akisi ve FINAL STATE eklendi|6|6c76d8c|
