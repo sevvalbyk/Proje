@@ -62,6 +62,57 @@ def parse_program_file(filepath, memory):
             lo_byte = int(val_part[2:], 16)
             memory.load_byte_initial(addr, hi_byte)
             memory.load_byte_initial(addr + 1, lo_byte)
+            def to_signed_8bit(byte_val):
+    byte_val &= 0xFF
+    return byte_val - 256 if byte_val >= 0x80 else byte_val
+
+
+def format_output_f(byte_val, mode_x, decode_float8_fn=None):
+    byte_val &= 0xFF
+    if mode_x == 0:
+        return f"{byte_val:02X}"
+    if mode_x == 1:
+        return str(to_signed_8bit(byte_val))
+    if mode_x == 2:
+        return chr(byte_val)
+    if mode_x == 3:
+        if decode_float8_fn is None:
+            return "0"
+        return str(decode_float8_fn(byte_val))
+    raise ValueError(f"Invalid OUTPUT mode X={mode_x}")
+
+
+def execute_role_a_opcode(opcode, r, s, xy, regs, memory, output_lines, decode_float8_fn=None):
+    if opcode == 0x1:
+        regs[r] = memory.read(xy)
+        return f"R{r:X}={regs[r]:02X}"
+
+    if opcode == 0x2:
+        regs[r] = xy & 0xFF
+        return f"R{r:X}={regs[r]:02X}"
+
+    if opcode == 0x3:
+        memory.write(xy, regs[r])
+        return f"[{xy:02X}]={regs[r]:02X}"
+
+    if opcode == 0xD:
+        addr = regs[s]
+        regs[r] = memory.read(addr)
+        return f"R{r:X}={regs[r]:02X}"
+
+    if opcode == 0xE:
+        addr = regs[s]
+        memory.write(addr, regs[r])
+        return f"[{addr:02X}]={regs[r]:02X}"
+
+    if opcode == 0xF:
+        mode_x = xy & 0xF
+        line = format_output_f(regs[r], mode_x, decode_float8_fn)
+        output_lines.append(line)
+        return f"output: {line}"
+
+    return None
+            
 
     return errors
 
