@@ -9,3 +9,4 @@
 |12.12.2026|Şevval BÜYÜK|Rol B|cpu.py dosyasındaki girinti ve yazım hatalarını düzelttim, kodun eksiksiz çalıştığından emin oldum|-|6757dd0|
 |13.12.2026|DEFNE ÖZSOY|RolA|memory.py: 256 hucrelik bellek sinifi ekledim|2|881e98d|
 |13.12.2026|DEFNEÖZSOY|RolA|memory.py: dosya yukleyici ve satir bazli hata dogrulama eklendi|5|90440b1|
+|13.12.2026|defne özsoy|ROLA|memory.py: 1, 2, 3, D, E ve F komutlari uygulandi|1|346174e|
