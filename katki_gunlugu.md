@@ -19,3 +19,7 @@
 |14.12.2026|Şevval BÜYÜK|Rol B|cpu.py'de run_cpu eklendi ve komut bağlantıları düzenlendi|1|9598db7|
 |14.12.2026|Şevval BÜYÜK|Rol B|vole.py'de FINAL STATE durma satırı düzenlendi|-|10885d6|
 |14.12.2026|Şevval BÜYÜK|Rol B|memory.py: parse_program_file içinde eksik olan return errors eklendi ve fonksiyon dışındaki fazladan return errors satırı silindi; böylece hatalı satırlarda LOAD ERRORS: çıktısı çalışır hale getirildi.|2|db0d9d2|
+|14.12.2026|Şevval BÜYÜK|Rol B|tests/test_zero_add.txt: sıfırla toplama test programı eklendi.|2|6f2716f|
+|14.12.2026|Şevval BÜYÜK|Rol B|tests/test_zero_add.expected: test_zero_add.txt için beklenen çıktı dosyası eklendi.|1|27c6834|
+|14.12.2026|Şevval BÜYÜK|Rol B|tests/test_halt_immediate.txt: anında durma test programı eklendi.|1|9d4f5e6|
+|14.12.2026|Şevval BÜYÜK|Rol B|tests/test_halt_immediate.expected: test_halt_immediate.txt için beklenen çıktı dosyası eklendi.|1|47fc14c|
