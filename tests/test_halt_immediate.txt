@@ -1,0 +1,2 @@
+; İlk komutta durma testi
+00: C000 ; dur
