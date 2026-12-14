@@ -1,0 +1,6 @@
+; Test 2 (Rol C): 8-bit kayan nokta tasma (FLOAT OVERFLOW) testi
+00: 2078 ; R0 <- 0x78 (4.0)
+02: 2178 ; R1 <- 0x78 (4.0)
+04: 6201 ; R2 <- R0 + R1 (4.0 + 4.0 -> us +4 > +3 -> FLOAT OVERFLOW)
+06: F203 ; Buraya ulasilmamali
+08: C000 ; DUR (HALT)
