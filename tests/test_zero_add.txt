@@ -1,0 +1,7 @@
+; Sıfır ile toplama ve yazdırma testi
+00: 2000 ; R0 <- 00
+02: 212A ; R1 <- 2A (onluk 42)
+04: 5201 ; R2 <- R0 + R1
+06: F201 ; R2'yi işaretli onluk yazdır
+08: F200 ; R2'yi onaltılık yazdır
+0A: C000 ; dur
