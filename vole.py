@@ -23,7 +23,8 @@ def parse_start_address(start_str):
 
 def print_final_state(stop_reason, pc, steps, regs, memory):
     print("FINAL STATE:")
-    print(f"{stop_reason} at PC={pc:02X} after {steps} steps")
+    clean_reason = stop_reason.split(" at PC=")[0]
+    print(f"{clean_reason} at PC={pc:02X} after {steps} steps")
     reg_line_1 = " ".join(f"R{i:X}={regs[i]:02X}" for i in range(8))
     reg_line_2 = " ".join(f"R{i:X}={regs[i]:02X}" for i in range(8, 16))
     print(reg_line_1)
