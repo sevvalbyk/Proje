@@ -1,0 +1,8 @@
+; Basit geri atlama / sayaç testi
+00: 2000 ; R0 <- 00
+02: 2101 ; R1 <- 01
+04: 2200 ; R2 <- 00 (sayaç)
+06: 2303 ; R3 <- 03 (üst sınır)
+08: 5221 ; R2 <- R2 + R1
+0A: F201 ; R2'yi işaretli onluk yazdır
+0C: B008 ; R0 == R0 olduğundan 08 adresine koşulsuz atla (1000 adım sınırı test edilebilir)
