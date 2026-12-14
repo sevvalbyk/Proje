@@ -18,3 +18,4 @@
 |14.12.2026|Şevval BÜYÜK|Rol B|vole.py'deki float8 çağrıları float8.py'deki fonksiyon isimleriyle uyumlu hale getirildi|1|24eddc5|
 |14.12.2026|Şevval BÜYÜK|Rol B|cpu.py'de run_cpu eklendi ve komut bağlantıları düzenlendi|1|9598db7|
 |14.12.2026|Şevval BÜYÜK|Rol B|vole.py'de FINAL STATE durma satırı düzenlendi|-|10885d6|
+|14.12.2026|Şevval BÜYÜK|Rol B|memory.py: parse_program_file içinde eksik olan return errors eklendi ve fonksiyon dışındaki fazladan return errors satırı silindi; böylece hatalı satırlarda LOAD ERRORS: çıktısı çalışır hale getirildi.|2|db0d9d2|
