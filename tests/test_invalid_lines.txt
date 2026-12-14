@@ -1,0 +1,6 @@
+; Yükleyici hata testi - birden fazla hatalı satır içermeli
+00: 2005
+02: 2107
+04: 52G1 ; geçersiz onaltılık basamak
+06 3280 ; iki nokta üst üste eksik
+08: C000
