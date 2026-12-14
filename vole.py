@@ -3,10 +3,11 @@ import sys
 from memory import Memory, parse_program_file
 
 try:
-    from float8 import float8_decode, float8_add
+    from float8 import decode_float8, add_float8, FloatOverflowError
 except ImportError:
-    float8_decode = None
-    float8_add = None
+    decode_float8 = None
+    add_float8 = None
+    FloatOverflowError = Exception
 
 try:
     from cpu import run_cpu
@@ -64,8 +65,8 @@ def main():
         memory=mem,
         start_pc=start_pc,
         trace=args.trace,
-        float8_add_fn=float8_add,
-        float8_decode_fn=float8_decode,
+        float8_add_fn=add_float8,
+        float8_decode_fn=decode_float8,
     )
 
     print("OUTPUT:")
