@@ -12,3 +12,4 @@
 |13.12.2026|DEFNE ÖZSOY|Rol A|memory.py: 1, 2, 3, D, E ve F komutları uyguladım |1|346174e|
 |13.12.21026|DEFNE ÖZSOY|Rol A|vole.py: CLI argumanlari, cikti akisi ve FINAL STATE ekledim|6|6c76d8c|
 |14.12.2026|Rukiye Nas|Rol C|float8.py:8-bit kayan nokta çözme, normalleştirme/kesme ile kodlama ve opcode 6 toplama mantığı eklendi|3|3e4d58d|
+|14.12.2026|DEFNE ÖZSOY |Rol A|tests/test_invalid_lines.txt ekledim; geçersiz onaltılık değer ve eksik iki nokta üst üste içeren yükleyici hata test programı oluşturdum|1|9f16577|
