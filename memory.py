@@ -62,6 +62,8 @@ def parse_program_file(filepath, memory):
             lo_byte = int(val_part[2:], 16)
             memory.load_byte_initial(addr, hi_byte)
             memory.load_byte_initial(addr + 1, lo_byte)
+
+    return errors
 def to_signed_8bit(byte_val):
     byte_val &= 0xFF
     return byte_val - 256 if byte_val >= 0x80 else byte_val
@@ -111,8 +113,5 @@ def execute_role_a_opcode(opcode, r, s, xy, regs, memory, output_lines, decode_f
         return f"output: {line}"
 
     return None
-            
-
-    return errors
 
 
