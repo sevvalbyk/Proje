@@ -1,0 +1,7 @@
+; 7F (127) + 01 (1) taşma testi
+00: 207F ; R0 <- 7F
+02: 2101 ; R1 <- 01
+04: 5201 ; R2 <- R0 + R1 (taşma beklenir)
+06: F201 ; R2'yi işaretli onluk yazdır
+08: F200 ; R2'yi onaltılık yazdır
+0A: C000 ; dur
