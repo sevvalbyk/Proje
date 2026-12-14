@@ -14,3 +14,4 @@
 |14.12.2026|Rukiye Nas|Rol C|float8.py:8-bit kayan nokta çözme, normalleştirme/kesme ile kodlama ve opcode 6 toplama mantığı eklendi|3|3e4d58d|
 |14.12.2026|DEFNE ÖZSOY |Rol A|tests/test_invalid_lines.txt ekledim; geçersiz onaltılık değer ve eksik iki nokta üst üste içeren yükleyici hata test programı oluşturdum|1|9f16577|
 |14.12.2026|DEFNE ÖZSOY |Rol A|tests/test_int_overflow.txt ekledim; 7F+01 ikiye tümleyen toplama taşması ve F komutunun onluk/onaltılık çıktı modlarını test eden program yazdım|1|f3fe4d3|
+|14.12.2026 |DEFNE ÖZSOY |Rol A|tests/test_loop_jump.txt ekledim; B008 koşulsuz atlama ile geri sıçrayan sayaç/döngü ve 1000 adım sınırını sınayan test programı hazırladım|1|938d6dc|
