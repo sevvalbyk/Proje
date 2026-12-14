@@ -23,3 +23,4 @@
 |14.12.2026|Şevval BÜYÜK|Rol B|tests/test_zero_add.expected: test_zero_add.txt için beklenen çıktı dosyası eklendi.|1|27c6834|
 |14.12.2026|Şevval BÜYÜK|Rol B|tests/test_halt_immediate.txt: anında durma test programı eklendi.|1|9d4f5e6|
 |14.12.2026|Şevval BÜYÜK|Rol B|tests/test_halt_immediate.expected: test_halt_immediate.txt için beklenen çıktı dosyası eklendi.|1|47fc14c|
+|14.12.2026|Şevval BÜYÜK|Rol B|python tests/run_tests.py çalıştırılarak tüm testlerin başarılı şekilde geçtiği doğrulandı.|4|---|
