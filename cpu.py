@@ -34,8 +34,8 @@ class CPU:
             return self.stop_reason
 
         if opcode == 0x4:
-            self.registers[s] = self.registers[r] & 0xFF
-            return f"R{s:X}={self.registers[s]:02X}"
+            self.registers[t] = self.registers[s] & 0xFF
+            return f"R{t:X}={self.registers[t]:02X}"
 
         if opcode == 0x5:
             total = to_signed8(self.registers[s]) + to_signed8(self.registers[t])
@@ -92,7 +92,7 @@ class CPU:
             self.memory,
             self.output_lines,
             self.float8_decode_fn,
-        )
+        ) 
         if role_a_effect is not None:
             return role_a_effect
 
@@ -116,7 +116,7 @@ class CPU:
             0x1: f"LOAD R{r:X}<-[{xy:02X}]",
             0x2: f"LOAD R{r:X}<-{xy:02X}",
             0x3: f"STORE [{xy:02X}]<-R{r:X}",
-            0x4: f"MOVE R{s:X}<-R{r:X}",
+            0x4: f"MOVE R{t:X}<-R{s:X}",
             0x5: f"ADD R{r:X}<-R{s:X}+R{t:X}",
             0x6: f"FADD R{r:X}<-R{s:X}+R{t:X}",
             0x7: f"OR R{r:X}<-R{s:X}|R{t:X}",
@@ -125,8 +125,8 @@ class CPU:
             0xA: f"ROT R{r:X} right {t:X}",
             0xB: f"JUMP {xy:02X} if R{r:X}==R0",
             0xC: "HALT",
-            0xD: f"ILOAD R{r:X}<-[R{s:X}]",
-            0xE: f"ISTORE [R{s:X}]<-R{r:X}",
+            0xD: f"ILOAD R{r:X}<-[R{t:X}]",
+            0xE: f"ISTORE [R{t:X}]<-R{r:X}",
             0xF: f"OUT R{r:X} mode {t:X}",
         }
         return names.get(op, f"OP_{op:X} {ir:04X}")
