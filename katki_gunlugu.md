@@ -25,4 +25,7 @@
 |14.12.2026|Şevval BÜYÜK|Rol B|tests/test_halt_immediate.expected: test_halt_immediate.txt için beklenen çıktı dosyası eklendi.|1|47fc14c|
 |14.12.2026|Şevval BÜYÜK|Rol B|python tests/run_tests.py çalıştırılarak tüm testlerin başarılı şekilde geçtiği doğrulandı.|4|---|
 |14.12.2026|Rukiye Nas|Rol C|tests/run_tests.py: .txt dosyalarını vole.py ile çalıştıran ve .expected çıktıklarında karşılaştıran test koşucusu eklendi|1|bddb90e|
-|14.12.2026|Rukiye Nas|Rol C|tests/test_float_trunc.txt:8bit kayan nokta toplama ve kesme test programı eklendi|1|
+|14.12.2026|Rukiye Nas|Rol C|tests/test_float_trunc.txt:8bit kayan nokta toplama ve kesme test programı eklendi|1|c9ba96e|
+|14.12.2026|Rukiye Nas|Rol C|tests/test_float_trunc.expected:kesme testinin elle hesaplanan beklenen OUTPUT ve FINAL STATE çıktısı eklendi|1|89463d9|
+|15.12.2026|Rukiye Nas|Rol C|tests/test_float_overflow.txt: 8bit kayan nokta taşma test programı eklendi|1|e4c8af8|
+|15.12.2026|Rukiye Nas|Rol C|tests/test_float_overflow.excepted: taşma testinin elle hesaplanan beklenen FLOAT OVERFLOW çıktısı eklendi|1|98031b9|
