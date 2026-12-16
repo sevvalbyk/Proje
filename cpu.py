@@ -156,8 +156,10 @@ class CPU:
             xy = self.ir & 0xFF
 
             effect = self._execute(op, r, s, t, xy, exec_pc)
+            if self.halted and self.stop_reason != "STEP LIMIT REACHED":
+                self.pc = exec_pc
             if trace:
-                self.trace.append(f"{self.steps} {exec_pc:02X} {self.ir:04X} {self.disassemble(self.ir)} | {effect}")
+                self.trace.append(...)
 
         return self
 
