@@ -3,7 +3,7 @@ OUTPUT:
 6A
 
 FINAL STATE:
-HALT at PC=0A
+HALT at PC=0A after 6 steps
 R0: 6A
 R1: 28
 R2: 6A
@@ -20,3 +20,4 @@ RC: 00
 RD: 00
 RE: 00
 RF: 00
+Changed memory: none
