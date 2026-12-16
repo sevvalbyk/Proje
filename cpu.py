@@ -87,12 +87,13 @@ class CPU:
             opcode,
             r,
             s,
+            t,
             xy,
             self.registers,
             self.memory,
             self.output_lines,
             self.float8_decode_fn,
-        ) 
+        )
         if role_a_effect is not None:
             return role_a_effect
 
