@@ -24,3 +24,5 @@
 |14.12.2026|Şevval BÜYÜK|Rol B|tests/test_halt_immediate.txt: anında durma test programı eklendi.|1|9d4f5e6|
 |14.12.2026|Şevval BÜYÜK|Rol B|tests/test_halt_immediate.expected: test_halt_immediate.txt için beklenen çıktı dosyası eklendi.|1|47fc14c|
 |14.12.2026|Şevval BÜYÜK|Rol B|python tests/run_tests.py çalıştırılarak tüm testlerin başarılı şekilde geçtiği doğrulandı.|4|---|
+|14.12.2026|Rukiye Nas|Rol C|tests/run_tests.py: .txt dosyalarını vole.py ile çalıştıran ve .expected çıktıklarında karşılaştıran test koşucusu eklendi|1|bddb90e|
+|14.12.2026|Rukiye Nas|Rol C|tests/test_float_trunc.txt:8bit kayan nokta toplama ve kesme test programı eklendi|1|
