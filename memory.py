@@ -83,7 +83,7 @@ def format_output_f(byte_val, mode_x, decode_float8_fn=None):
     raise ValueError(f"Invalid OUTPUT mode X={mode_x}")
 
 
-def execute_role_a_opcode(opcode, r, s, xy, regs, memory, output_lines, decode_float8_fn=None):
+def execute_role_a_opcode(opcode, r, s, t, xy, regs, memory, output_lines, decode_float8_fn=None):
     if opcode == 0x1:
         regs[r] = memory.read(xy)
         return f"R{r:X}={regs[r]:02X}"
@@ -97,12 +97,12 @@ def execute_role_a_opcode(opcode, r, s, xy, regs, memory, output_lines, decode_f
         return f"[{xy:02X}]={regs[r]:02X}"
 
     if opcode == 0xD:
-        addr = regs[s]
+        addr = regs[t]
         regs[r] = memory.read(addr)
         return f"R{r:X}={regs[r]:02X}"
 
     if opcode == 0xE:
-        addr = regs[s]
+        addr = regs[t]
         memory.write(addr, regs[r])
         return f"[{addr:02X}]={regs[r]:02X}"
 
